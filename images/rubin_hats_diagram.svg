@@ -23,9 +23,9 @@
   <text x="145" y="354" font-size="20" fill="#333" text-anchor="middle">live crossmatch of</text>
   <text x="145" y="382" font-size="20" fill="#333" text-anchor="middle">the alert stream</text>
 
-  <!-- right: in progress -->
-  <rect x="530" y="60" width="250" height="150" rx="12" fill="#fbeedf" stroke="#c26a1b" stroke-width="3"/>
-  <text x="655" y="102" font-size="24" font-weight="bold" fill="#8a4a10" text-anchor="middle">Prompt Products</text>
+  <!-- right: PPDB available, light curves in progress -->
+  <rect x="530" y="60" width="250" height="150" rx="12" fill="#e6f4ec" stroke="#2e8b57" stroke-width="3"/>
+  <text x="655" y="102" font-size="24" font-weight="bold" fill="#1d5e3a" text-anchor="middle">Prompt Products</text>
   <text x="655" y="136" font-size="20" fill="#333" text-anchor="middle">database in HATS,</text>
   <text x="655" y="164" font-size="20" fill="#333" text-anchor="middle">for bulk analysis</text>
 
@@ -43,7 +43,7 @@
   <!-- arrows -->
   <path d="M272,150 C295,165 300,190 306,205" fill="none" stroke="#2e8b57" stroke-width="5" marker-end="url(#a-green)"/>
   <path d="M272,320 C295,300 300,275 306,258" fill="none" stroke="#2e8b57" stroke-width="5" marker-end="url(#a-green)"/>
-  <path d="M528,150 C505,165 500,190 494,205" fill="none" stroke="#c26a1b" stroke-width="5" stroke-dasharray="12 7" marker-end="url(#a-orange)"/>
+  <path d="M528,150 C505,165 500,190 494,205" fill="none" stroke="#2e8b57" stroke-width="5" marker-end="url(#a-green)"/>
   <path d="M528,320 C505,300 500,275 494,258" fill="none" stroke="#c26a1b" stroke-width="5" stroke-dasharray="12 7" marker-end="url(#a-orange)"/>
 
   <text x="400" y="320" font-size="18" fill="#555" text-anchor="middle">all in HATS,</text>
